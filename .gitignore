@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# JetBrains / PyCharm IDE files
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets (if added later)
+.env
+
+.streamlit/secrets.toml
