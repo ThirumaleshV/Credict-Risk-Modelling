@@ -358,7 +358,6 @@ Potential improvements for this project include:
 **Thirumalesh V**
 
 MSc Data Science and Analytics  
-Garden City University
 
 **GitHub:** [ThirumaleshV](https://github.com/ThirumaleshV)
 
