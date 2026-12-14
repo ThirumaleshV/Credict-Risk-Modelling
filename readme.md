@@ -256,7 +256,7 @@ Make sure you have installed:
 Open your terminal and execute:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git https://github.com/ThirumaleshV/Credict-Risk-Modelling.git
 ```
 
 ### Step 2: Navigate to the Project Directory
